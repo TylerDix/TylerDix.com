@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>An offline chatbot</title>
+<meta name="description" content="An AI chatbot that runs on a Mac mini with no internet.">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: #0b1220; color: #e2e8f0;
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5; -webkit-font-smoothing: antialiased;
+    display: flex; justify-content: center;
+  }
+  main { width: 100%; max-width: 560px; padding: 44px 22px 60px; }
+  h1 {
+    font-size: clamp(30px, 8vw, 40px); line-height: 1.12; margin: 0 0 18px;
+    color: #f8fafc; letter-spacing: -0.02em; font-weight: 800;
+  }
+  h1 .accent { color: #38bdf8; }
+  .sub { font-size: clamp(17px, 4.6vw, 20px); color: #cbd5e1; margin: 0 0 26px; }
+  .frame {
+    border: 1px solid #1e293b; border-radius: 18px; overflow: hidden;
+    background: #000; box-shadow: 0 18px 50px rgba(0,0,0,.5);
+  }
+  video { display: block; width: 100%; height: auto; }
+  .cap { text-align: center; font-size: 15px; color: #94a3b8; margin: 14px 0 0; }
+  .kicker {
+    margin-top: 30px; font-size: clamp(17px, 4.4vw, 19px); color: #e2e8f0;
+    border-left: 3px solid #38bdf8; padding: 2px 0 2px 16px;
+  }
+  .kicker b { color: #f8fafc; }
+</style>
+</head>
+<body>
+<main>
+  <h1>It&rsquo;s like ChatGPT &mdash; but it needs <span class="accent">no internet</span>.</h1>
+  <p class="sub">This runs right on the computer. Watch the Wi&#8209;Fi switch off &mdash; and it keeps answering, all on its own.</p>
+  <div class="frame">
+    <video autoplay muted loop playsinline controls preload="auto" src="demo.mp4"></video>
+  </div>
+  <p class="cap">The Wi&#8209;Fi is off the entire time.</p>
+  <p class="kicker"><b>Nothing goes online. Nothing leaves the room.</b> You can ask it anything &mdash; it all happens inside the machine.</p>
+</main>
+</body>
+</html>
